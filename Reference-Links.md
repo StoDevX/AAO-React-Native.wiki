@@ -1,1 +1,5 @@
 - https://github.com/joseph-roque/campus-guide
+- https://github.com/umhan35/react-native-search-bar
+- https://github.com/clayton-shopify/bus-follower-react
+- https://github.com/siger-young/react-native-bus-query
+- https://github.com/marcin-mazurek/pocketable
