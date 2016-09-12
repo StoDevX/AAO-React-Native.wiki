@@ -55,7 +55,7 @@
 
 # Meta
 
-#### Building process [meta]
+#### Build process [meta]
   * [Build for production](https://github.com/StoDevx/AAO-React-Native/wiki/Build-for-production)
 
 
