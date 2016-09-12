@@ -11,6 +11,9 @@
 #### News
 #### Oleville
 #### Push Notifications
+#### Print Release
+  * [Mobile view](https://github.com/StoDevX/AAO-React-Native/wiki/Print-release-mobile)
+
 #### SIS
 #### Stav Menu
 #### Settings
