@@ -48,6 +48,7 @@
 
 #### Streaming Media
   * [Streaming events view](https://github.com/StoDevX/AAO-React-Native/wiki/Streaming-events-view)
+  * [Weekly Movie view](https://github.com/StoDevX/AAO-React-Native/wiki/Weekly-movie-view)
 
 
 #### TES
