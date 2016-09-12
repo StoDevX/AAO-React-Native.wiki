@@ -15,7 +15,11 @@
 #### Campus Map
 
 
+#### Design [meta]
+  * [Android drawer](https://github.com/StoDevX/AAO-React-Native/wiki/Android-drawer)
+
 #### Directory
+
 
 #### Home Page
   * [Editing idea](https://github.com/StoDevX/AAO-React-Native/wiki/Home-screen-editing)
