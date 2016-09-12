@@ -1,6 +1,7 @@
+# Modules
+
 #### Building Hours
-#### Building process [meta]
-  * [Build for production](https://github.com/StoDevx/AAO-React-Native/wiki/Build-for-production)
+
 
 #### Cage Menu
 
@@ -15,14 +16,7 @@
 #### Campus Map
 
 
-#### Design [meta]
-  * [Android drawer](https://github.com/StoDevX/AAO-React-Native/wiki/Android-drawer)
-
 #### Directory
-
-
-#### Home Page
-  * [Editing idea](https://github.com/StoDevX/AAO-React-Native/wiki/Home-screen-editing)
 
 
 #### Important Contacts
@@ -32,9 +26,6 @@
 
 
 #### Oleville
-
-
-#### Push Notifications
 
 
 #### Print Release
@@ -60,3 +51,22 @@
   * [TES view](https://github.com/StoDevX/AAO-React-Native/wiki/TES)
 
 #### Transportation
+
+
+# Meta
+
+#### Building process [meta]
+  * [Build for production](https://github.com/StoDevx/AAO-React-Native/wiki/Build-for-production)
+
+
+#### Design [meta]
+  * [Android drawer](https://github.com/StoDevX/AAO-React-Native/wiki/Android-drawer)
+
+
+#### Home Page
+  * [Editing idea](https://github.com/StoDevX/AAO-React-Native/wiki/Home-screen-editing)
+
+
+#### Push Notifications
+
+
