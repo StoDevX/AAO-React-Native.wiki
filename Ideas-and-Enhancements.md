@@ -7,6 +7,8 @@
 #### Campus Map
 #### Directory
 #### Home Page
+  * [Editing idea](https://github.com/StoDevX/AAO-React-Native/wiki/Home-screen-editing)
+
 #### Important Contacts
 #### News
 #### Oleville
