@@ -55,11 +55,11 @@
 
 # Meta
 
-#### Build process [meta]
+#### Build process
   * [Build for production](https://github.com/StoDevx/AAO-React-Native/wiki/Build-for-production)
 
 
-#### Design [meta]
+#### Design
   * [Android drawer](https://github.com/StoDevX/AAO-React-Native/wiki/Android-drawer)
 
 
