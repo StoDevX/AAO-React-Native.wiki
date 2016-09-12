@@ -1,3 +1,7 @@
+Issue [#74](https://github.com/StoDevX/AAO-React-Native/issues/74) 
+
+***
+
 **@elijahverdoorn:**
 
 Given that we are already storing user's usernames and passwords, can we make it easy for students to input their hours into TES?
