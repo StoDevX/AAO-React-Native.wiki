@@ -1,4 +1,4 @@
-Issue [#70](https://github.com/StoDevX/AAO-React-Native/issues/70) 
+Issue [#135](https://github.com/StoDevX/AAO-React-Native/issues/135) 
 
 ***
 
