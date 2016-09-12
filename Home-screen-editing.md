@@ -33,7 +33,7 @@ Good point :laughing: It's probably about at our level right now, I guess.
 
 ***
 
-**@dvolz:**
+**@drewvolz:**
 
 * [react-native-sortable-listview](https://www.npmjs.com/package/react-native-sortable-listview)
 * [react-native-SortableList](https://github.com/hayeah/react-native-SortableList)
