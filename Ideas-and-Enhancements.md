@@ -20,7 +20,7 @@
 #### Stav Menu
 #### Settings
 #### Streaming Media
-  * [Streaming events view]((https://github.com/StoDevX/AAO-React-Native/wiki/Streaming-events-view)
+  * [Streaming events view](https://github.com/StoDevX/AAO-React-Native/wiki/Streaming-events-view)
 
 #### TES
   * [TES view](https://github.com/StoDevX/AAO-React-Native/wiki/TES)
