@@ -1,4 +1,6 @@
 #### Building Hours
+#### Building process [meta]
+  * [Build for production](https://github.com/StoDevx/AAO-React-Native/wiki/Build-for-production) 
 #### Cage Menu
 #### Calendar
   * [Pause Events on Calendar](https://github.com/StoDevX/AAO-React-Native/wiki/Pause-Events-on-Calendar)
