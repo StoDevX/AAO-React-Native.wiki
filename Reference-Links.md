@@ -16,3 +16,14 @@
 - https://github.com/naoufal/react-native-passcode-auth
 - https://github.com/naoufal/react-native-touch-id
 - https://github.com/DriveWealth/react-native-onepassword
+
+### ideas about augmented reality and navigation
+- https://www.netguru.co/blog/augmented-reality-mobile-android
+- https://github.com/inovex/tango-ar-navigation-example
+- http://ase.cpsc.ucalgary.ca/uploads/Publications/ThesisV1.0.pdf
+- http://wiki.openstreetmap.org/wiki/List_of_OSM-based_services
+- https://core.ac.uk/download/pdf/35470950.pdf
+- https://github.com/jyanyuk/Placemark-Prototype
+- https://appsto.re/us/-v_WE.i
+- http://www.cs.bowiestate.edu/sharad/vrlab/arttoolkit.html
+- http://techfragments.com/indoors-positioning-without-gps/
