@@ -27,3 +27,8 @@
 - https://appsto.re/us/-v_WE.i
 - http://www.cs.bowiestate.edu/sharad/vrlab/arttoolkit.html
 - http://techfragments.com/indoors-positioning-without-gps/
+
+### ideas about easter eggs
+- Add an easter egg to the Credits screen. If someone drags the app icon, the icon should turn into a basketball that they can shoot
+  - https://github.com/FaridSafi/react-native-basketball
+- Falling snow of (ole the lion?) similar to the falling narwhal snow in KSTO's app
