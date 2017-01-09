@@ -16,6 +16,8 @@
 - https://github.com/naoufal/react-native-passcode-auth
 - https://github.com/naoufal/react-native-touch-id
 - https://github.com/DriveWealth/react-native-onepassword
+- SFViewController: https://www.npmjs.com/package/react-native-safari-view
+- Chrome Custom Tabs: https://www.npmjs.com/package/react-native-custom-tabs
 
 ### ideas about augmented reality and navigation
 - https://www.netguru.co/blog/augmented-reality-mobile-android
