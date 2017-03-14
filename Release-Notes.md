@@ -1,4 +1,4 @@
-## v2.2.0
+## v2.2.0 – Now with a Menu Switcher
 
 > up to date as of b925ab348e087e76ae39302ba9e750c90f0fc214
 
