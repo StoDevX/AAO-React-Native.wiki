@@ -30,7 +30,7 @@
 • Move Oleville into the News section
 • Open Directory and Maps in a faster browser
 • Allow text selection in <TODO: which views?>
-• Reworked the iOS Building Hours detail view for clarity
+• Rework the iOS Building Hours detail view for clarity
 
 # THANKS #
 We love feedback! Email us at odt@stolaf.edu with ideas! suggestions! complaints! problems! We can't really answer homework questions, though; you might want to swing by the Academic Support Center for that.
