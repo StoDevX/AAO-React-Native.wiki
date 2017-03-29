@@ -1,8 +1,8 @@
-How do I install Google Play Services?
+[How do I install Google Play Services?](https://www.genymotion.com/help/desktop/faq/#google-play-services)
 
 For intellectual property reasons, Google Play Services are not included by default in Genymotion virtual devices. However, if you really need them, you can use the packages provided by OpenGapps. Simply follow these steps:
 
-1. Visit opengapps.org
+1. Visit [opengapps.org](opengapps.org)
 1. Select x86 as platform
 1. Choose the Android version corresponding to your virtual device
 1. Select nano as variant
