@@ -9,11 +9,8 @@
 • Add thumbnails to the News article lists!
 • Enable Maps on Android!
 • Add a "Share" button to News articles!
-• Add student org events to the Calendar section!
-  - If you're part of an org, go to Presence.io to add events
-• Pretty much solved the login issues!
-  - The only thing that needs the Google login now is the Courses view
-  - All your balances are pulled from somewhere new
+• Solved the login issues for Balances!
+  - We've had to disable the Courses view for a while, though
 • Show "New" student orgs at the top of the list!
   - They pop out of the formless void frequently, so check back often
 
