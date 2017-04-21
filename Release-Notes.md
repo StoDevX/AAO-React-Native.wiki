@@ -1,6 +1,6 @@
 ## v2.2.0 – Now with a Menu Switcher
 
-> up to date as of b925ab348e087e76ae39302ba9e750c90f0fc214
+> up to date as of #86b8d2c66687b337193f27844eb93ba7cd926f18: [`86b8d2c...master`](https://github.com/StoDevX/AAO-React-Native/compare/86b8d2c66687b337193f27844eb93ba7cd926f18...master)
 
 ```markdown
 # NEW FEATURES #
@@ -28,6 +28,7 @@
 • Open Directory and Maps in a faster browser
 • Allow text selection in <TODO: which views?>
 • Rework the iOS Building Hours detail view for clarity
+• Make the webcams less buggy
 
 # THANKS #
 We love feedback! Email us at odt@stolaf.edu with ideas! suggestions! complaints! problems! We can't really answer homework questions, though; you might want to swing by the Academic Support Center for that.
