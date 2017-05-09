@@ -1,6 +1,6 @@
 ## v2.2.0 – Now with a Menu Switcher
 
-> up to date as of #86b8d2c66687b337193f27844eb93ba7cd926f18: [`86b8d2c...master`](https://github.com/StoDevX/AAO-React-Native/compare/86b8d2c66687b337193f27844eb93ba7cd926f18...master)
+> up to date as of 9204d41f7420e0907294ae85f3313f84c5fe16a0: [`9204d41...master`](https://github.com/StoDevX/AAO-React-Native/compare/9204d41f7420e0907294ae85f3313f84c5fe16a0...master)
 
 ```markdown
 # NEW FEATURES #
