@@ -10,9 +10,8 @@
 • Enable Maps on Android!
 • Add a "Share" button to News articles!
 • Solved the login issues for Balances!
-  - We've had to disable the Courses view for a while, though
-• Show "New" student orgs at the top of the list!
-  - They pop out of the formless void frequently, so check back often
+  - We had to disable the Courses view, though.
+• Add a search bar to the Dictionary!
 
 # BUG FIXES #
 • Add an analytics opt-out switch
@@ -29,6 +28,7 @@
 • Allow text selection in <TODO: which views?>
 • Rework the iOS Building Hours detail view for clarity
 • Make the webcams less buggy
+• Reorganized the Settings screen
 
 # THANKS #
 We love feedback! Email us at odt@stolaf.edu with ideas! suggestions! complaints! problems! We can't really answer homework questions, though; you might want to swing by the Academic Support Center for that.
