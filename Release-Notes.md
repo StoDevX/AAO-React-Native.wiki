@@ -26,7 +26,6 @@
 # INTERNAL STUFFS #
 • Move Oleville into the News section
 • Open Directory and Maps in a faster browser
-• Allow text selection in <TODO: which views?>
 • Rework the iOS Building Hours detail view for clarity
 • Make the webcams less buggy
 • Reorganized the Settings screen
