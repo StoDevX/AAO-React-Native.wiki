@@ -12,7 +12,7 @@
 • Solved the login issues for Balances!
   - You'll now stay logged in until your password changes.
   - We had to disable the Courses view, though.
-• Add a search bar to the Dictionary!
+• Add a search bar to the Dictionary! (iOS only, sorry.)
 
 # BUG FIXES #
 • Add an analytics opt-out switch
