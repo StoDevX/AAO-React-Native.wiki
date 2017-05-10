@@ -10,6 +10,7 @@
 • Enable Maps on Android!
 • Add a "Share" button to News articles!
 • Solved the login issues for Balances!
+  - You'll now stay logged in until your password changes.
   - We had to disable the Courses view, though.
 • Add a search bar to the Dictionary!
 
