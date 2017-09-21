@@ -5,7 +5,7 @@
 - [x] Pull Important Contacts from github
 - [x] Migrating the dictionary to update remotely
 - [x] Make the app work better in landscape
-- [] Make the app work better on big screens
+- [ ] Make the app work better on big screens
 - [ ] Use the /directory API
 - [ ] Use the Papercut API
 - [ ] Caching remote content locally so we don't fetch it on every page open
