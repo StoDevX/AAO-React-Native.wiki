@@ -5,6 +5,7 @@
 - [x] Pull Important Contacts from github
 - [x] Migrating the dictionary to update remotely
 - [x] Make the app work better in landscape
+- [x] Pull transportation times from Github
 - [ ] Make the app work better on big screens
 - [ ] Use the /directory API
 - [ ] Use the Papercut API
@@ -13,6 +14,5 @@
 - [ ] There's an API for a live Northfield Lines bus tracker on their website
 - [ ] Investigating how to let people publish their own JS-only modules, and load them into the app
 - [ ] Make the app work for Carleton (all me)
-- [ ] Pull transportation times from Github
 - [ ] Convince the registrar to let me build a read-only student data api for SIS
 - [ ] Allow people to submit Facilities work orders from their phones, if Facilities would like
