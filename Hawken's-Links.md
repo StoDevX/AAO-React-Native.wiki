@@ -10,4 +10,14 @@
 
 - https://github.com/andpor/react-native-sqlite-storage
 
+- https://github.com/oblador/react-native-store-review Review the app in-app
+
 - https://medium.com/@kentcdodds/introducing-downshift-for-react-b1de3fca0817
+
+-----
+
+https://storybook.js.org/
+https://github.com/storybooks/storybook/tree/master/app/react-native
+https://github.com/oblador/loki/
+
+Storybook and visual regression testing
