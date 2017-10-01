@@ -1,23 +1,25 @@
 ## v2.4.0
 
+```markdown
 Hi Oles! Wow, it's been a while. First, we haven't fixed the SIS balances yet – we're working together with the college to make sure it's correct before we fix it once and for all.
 
-NEW FEATURES
-- A full-size iPad app! (It's really just the iPhone one, stretched out, but it's a lot nicer.)
-- A Building Hours editor! If you see some hours that are wrong, let us know!
-- A calendar detail view! And, sharing events from the calendar! And, adding events from the calendar to your phone!
-- KSTO Radio??? We think? If it doesn't work when KSTO starts playing again, we'll fix it.
-- A Streaming Events list!
-- A list of student work positions!
-- A Moodle button!
+# NEW FEATURES #
+• A full-size iPad app! (It's really just the iPhone one, stretched out, but it's a lot nicer.)
+• A Building Hours editor! If you see some hours that are wrong, let us know!
+• A calendar detail view! And, sharing events from the calendar! And, adding events from the calendar to your phone!
+• KSTO Radio??? We think? If it doesn't work when KSTO starts playing again, we'll fix it.
+• A Streaming Events list!
+• A list of student work positions!
+• A Moodle button!
 
-BUG FIXES
-- Webcams work again!
-- Bus schedules are correct again! We've also made it so we can update them separately, so they won't be so old for so long anymore.
+# BUG FIXES #
+• Webcams work again!
+• Bus schedules are correct again! We've also made it so we can update them separately, so they won't be so old for so long anymore.
 
-CHANGED
-- Redesigned the Important Contacts page!
-- Redesigned the Transportation "Other Modes" page!
+# CHANGED #
+• Redesigned the Important Contacts page!
+• Redesigned the Transportation "Other Modes" page!
+```
 
 
 ## v2.2.0 – Now with a Menu Switcher
