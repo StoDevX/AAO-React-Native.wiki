@@ -9,7 +9,7 @@ NEW FEATURES
 - KSTO Radio??? We think? If it doesn't work when KSTO starts playing again, we'll fix it.
 - A Streaming Events list!
 - A list of student work positions!
-- A Moodle button???
+- A Moodle button!
 
 BUG FIXES
 - Webcams work again!
