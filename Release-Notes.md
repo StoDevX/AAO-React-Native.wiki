@@ -1,6 +1,6 @@
 ## v2.4.0
 
-Hi Oles! Wow, it's been a while. FIRST, we haven't fixed the SIS balances yet – we're working together with the college to make sure it's correct before it turns on again.
+Hi Oles! Wow, it's been a while. First, we haven't fixed the SIS balances yet – we're working together with the college to make sure it's correct before we fix it once and for all.
 
 NEW FEATURES
 - Full size iPad app! It's really just the iPhone one, stretched out, but it's a lot nicer.
