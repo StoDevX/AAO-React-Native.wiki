@@ -3,7 +3,7 @@
 Hi Oles! Wow, it's been a while. First, we haven't fixed the SIS balances yet – we're working together with the college to make sure it's correct before we fix it once and for all.
 
 NEW FEATURES
-- Full size iPad app! It's really just the iPhone one, stretched out, but it's a lot nicer.
+- A full-size iPad app! (It's really just the iPhone one, stretched out, but it's a lot nicer.)
 - A Building Hours editor! If you see some hours that are wrong, let us know!
 - A calendar detail view! And, sharing events from the calendar! And, adding events from the calendar to your phone!
 - KSTO Radio??? We think? If it doesn't work when KSTO starts playing again, we'll fix it.
