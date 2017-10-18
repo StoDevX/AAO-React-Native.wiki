@@ -1,3 +1,11 @@
+## v2.4.1
+
+Edits in progress...
+
+```markdown
+Bug fixes and improvements and general awesomeness
+```
+
 ## v2.4.0
 
 ```markdown
