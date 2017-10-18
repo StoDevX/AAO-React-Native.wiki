@@ -3,7 +3,14 @@
 Edits in progress...
 
 ```markdown
-Bug fixes and improvements and general awesomeness
+Hey Oles! We're proud to announce version 2.4.1, bringing working SIS balances back among many other things!
+
+# FIXES #
+• SIS balances work again! We also added additional meal plan information. You should still trust Stav's staff more, but we're getting better at things!
+• A bunch of building hours and bus schedules got corrected! Note that most of these are loaded remotely—we only changed the fallback data.
+
+# UPDATES #
+• Lots of the components we depend on have been updated!
 ```
 
 ## v2.4.0
