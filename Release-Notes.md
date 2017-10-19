@@ -1,7 +1,5 @@
 ## v2.4.1
 
-Edits in progress...
-
 ```markdown
 Hey Oles! We're proud to announce version 2.4.1, bringing working SIS balances back among many other things!
 
