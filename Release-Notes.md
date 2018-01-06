@@ -1,12 +1,33 @@
 ## v2.5.0
+commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.4.2...master
+
 ```markdown
-iPhone X support! Wifi problem reporting! Releasing print jobs to printers! Favoriting buildings! All that, and more, in version 2-5-0!
+iPhone X support! Wifi problem reporting! Releasing print jobs to printers! Favoriting buildings! An alternate icon option! Hiding home screen icons! All that, and more, in version 2-5-0!
+
+👏👏👏 We'd like to congratulate Hannes $lastname on his (pronoun?) first contribution to All About Olaf! 👏👏👏
+
+# WIFI REPORTING #
+This is big. IT reached out to us and asked if we could add a way for people to report WiFi problems that they were having. 
+
+So we did! This is the first time we've used your location in the app – we record your current location and what device you're using, then we send it to a server that IT maintains. They're planning to look closely at where people are having issues, and this should give them much more clarity in that work.
 
 # NEW #
+- iPhone X support!
+- A calendar of the upcoming KSTO shows, powered by KSTO themselves!
+- A button to "call in" to KSTO! (You'll need an actual phone # to make the call.)
+- The ability to "favorite" buildings! (As requested by a student, and built by Hannes!)
+- A new icon choice! Check out the Settings page to switch icons!
+- Toggle switches to hide any number of icons from the home screen!
+- A button to report a wifi problem!
 
-# FIXES #
-
-# CHANGES #
+# FIXES & CHANGES #
+- Dependency updates, ofc
+- Made the Bus view go faster
+- Made the Menu views more resilient, with a "try again" button if they fail
+- Added placeholder images to the News story lists
+- Made the News stories open in a web browser
+- Cleaned up the SIS login block in Settings
+- Optimized the Building Hours images
 ```
 
 ## v2.4.1
