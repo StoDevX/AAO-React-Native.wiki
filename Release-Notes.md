@@ -1,3 +1,14 @@
+## v2.5.0
+```markdown
+iPhone X support! Wifi problem reporting! Releasing print jobs to printers! Favoriting buildings! All that, and more, in version 2-5-0!
+
+# NEW #
+
+# FIXES #
+
+# CHANGES #
+```
+
 ## v2.4.1
 
 ```markdown
