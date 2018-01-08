@@ -2,7 +2,7 @@
 commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.4.2...master
 
 ```markdown
-iPhone X support! Wifi problem reporting! Releasing print jobs to printers! Favoriting buildings! An alternate icon option! Hiding home screen icons! All that, and more, in version 2-5-0!
+iPhone X support! Wifi problem reporting! Favoriting buildings! An alternate icon option! Hiding home screen icons! All that, and more, in version 2-5-0!
 
 👏👏👏 We'd like to congratulate Hannes $lastname on his (pronoun?) first contribution to All About Olaf! 👏👏👏
 
