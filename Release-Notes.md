@@ -4,7 +4,7 @@ commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.4.2...master
 ```markdown
 iPhone X support! Wifi problem reporting! Favoriting buildings! An alternate icon option! Hiding home screen icons! All that, and more, in version 2-5-0!
 
-👏👏👏 We'd like to congratulate Hannes $lastname on his (pronoun?) first contribution to All About Olaf! 👏👏👏
+👏👏👏 We'd like to congratulate Hannes Carlsen on his first contribution to All About Olaf! 👏👏👏
 
 # WIFI REPORTING #
 This is big. IT reached out to us and asked if we could add a way for people to report WiFi problems that they were having. 
