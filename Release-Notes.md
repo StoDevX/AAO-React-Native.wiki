@@ -9,7 +9,7 @@ iPhone X support! Wifi problem reporting! Favoriting buildings! An alternate ico
 # WIFI REPORTING #
 This is big. IT reached out to us and asked if we could add a way for people to report WiFi problems that they were having. 
 
-So we did! This is the first time we've used your location in the app – we record your current location and what device you're using, then we send it to a server that IT maintains. They're planning to look closely at where people are having issues, and this should give them much more clarity in that work.
+So we did! This is the first time we've used your location in the app – we record your current location when you push the button and what device you're using, then we send it to a server that IT maintains. They're planning to look closely at where people are having issues, and this should give them much more clarity in that work.
 
 # NEW #
 - iPhone X support!
@@ -28,6 +28,13 @@ So we did! This is the first time we've used your location in the app – we rec
 - Made the News stories open in a web browser
 - Cleaned up the SIS login block in Settings
 - Optimized the Building Hours images
+- Added a prompt for when you've uninstalled Mail.app and the app can't send email, but you've asked it to
+- Restyled all the text-heavy views in the app, like Privacy and Credits
+- Redesigned the home screen colors for the first time ever
+
+# REMOVALS #
+- Dropped iOS 8.2 support – the app now requires at least iOS 8.3
+- Removed the custom stylesheet on the News articles – now we just open the website directly
 ```
 
 ## v2.4.1
