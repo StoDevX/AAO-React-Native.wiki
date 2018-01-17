@@ -14,7 +14,7 @@ So we did! This is the first time we've used your location in the app – we rec
 # NEW #
 - iPhone X support!
 - A calendar of the upcoming KSTO shows, powered by KSTO themselves!
-- A button to "call in" to KSTO! (You'll need an actual phone # to make the call.)
+- A button to "call in" to KSTO! (You'll need a phone to make the call.)
 - The ability to "favorite" buildings! (As requested by a student, and built by Hannes!)
 - A new icon choice! Check out the Settings page to switch icons!
 - Toggle switches to hide any number of icons from the home screen!
@@ -24,6 +24,7 @@ So we did! This is the first time we've used your location in the app – we rec
 - Dependency updates, ofc
 - Made the Bus view go faster
 - Made the Menu views more resilient, with a "try again" button if they fail
+- Made improvements to the KSTO player, added a button on Android to open the stream
 - Added placeholder images to the News story lists
 - Made the News stories open in a web browser
 - Cleaned up the SIS login block in Settings
