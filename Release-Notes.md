@@ -34,7 +34,6 @@ So we did! This is the first time we've used your location in the app – we rec
 - Redesigned the home screen colors for the first time ever
 
 # REMOVALS #
-- Dropped iOS 8.2 support – the app now requires at least iOS 8.3
 - Removed the custom stylesheet on the News articles – now we just open the website directly
 ```
 
