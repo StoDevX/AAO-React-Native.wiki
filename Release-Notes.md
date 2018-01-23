@@ -19,9 +19,10 @@ So we did! This is the first time we've used your location in the app – we rec
 - A new icon choice! Check out the Settings page to switch icons!
 - Toggle switches to hide any number of icons from the home screen!
 - A button to report a wifi problem!
+- KRLX streaming support! (The Carleton radio station.)
 
 # FIXES & CHANGES #
-- Dependency updates, ofc
+- Internal updates, ofc
 - Made the Bus view go faster
 - Made the Menu views more resilient, with a "try again" button if they fail
 - Made improvements to the KSTO player, added a button on Android to open the stream
