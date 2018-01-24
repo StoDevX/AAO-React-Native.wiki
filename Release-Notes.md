@@ -15,11 +15,12 @@ So we did! This is the first time we've used your location in the app – we rec
 - iPhone X support!
 - A calendar of the upcoming KSTO shows, powered by KSTO themselves!
 - A button to "call in" to KSTO! (You'll need a phone to make the call.)
+- KRLX streaming support! (The Carleton radio station.)
 - The ability to "favorite" buildings! (As requested by a student, and built by Hannes!)
 - A new icon choice! Check out the Settings page to switch icons!
 - Toggle switches to hide any number of icons from the home screen!
 - A button to report a wifi problem!
-- KRLX streaming support! (The Carleton radio station.)
+- A button to open TES!
 
 # FIXES & CHANGES #
 - Internal updates, ofc
