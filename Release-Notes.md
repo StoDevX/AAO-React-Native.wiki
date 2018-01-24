@@ -37,6 +37,8 @@ So we did! This is the first time we've used your location in the app – we rec
 
 # REMOVALS #
 - Removed the custom stylesheet on the News articles – now we just open the website directly
+- We no longer support iOS 8
+- We no longer support Android v4.1, v4.2, or v4.3
 ```
 
 ## v2.4.1
