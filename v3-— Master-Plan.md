@@ -16,3 +16,8 @@ There are three key components to this paradigm shift:
 2. **Reorganization of the App Into Modules**
 
 3. **Complete Ground-Up Redesign to Embrace Native-Feeling and Actually-Native Design Paradigms on both Android and iOS**
+
+<!-- ① ② ③ ④ -->
+
+## Redesign Plans
+
