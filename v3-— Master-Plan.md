@@ -21,3 +21,22 @@ There are three key components to this paradigm shift:
 
 ## Redesign Plans
 
+![](HawkrivesRedesign-1.jpeg)
+
+![](HawkrivesRedesign-2.jpeg)
+
+![](HawkrivesRedesign-3.jpeg)
+
+![](HawkrivesRedesign-4.jpeg)
+
+![](HawkrivesRedesign-5.jpeg)
+
+![](HawkrivesRedesign-6.jpeg)
+
+![](HawkrivesRedesign-7.jpeg)
+
+![](HawkrivesRedesign-8.jpeg)
+
+![](HawkrivesRedesign-9.jpeg)
+
+![](HawkrivesRedesign-10.jpeg)
