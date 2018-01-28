@@ -22,6 +22,10 @@
 
 -----
 
+- https://github.com/cuappdev/eatery/blob/b5946e45aff271deb2a5ad01e39090c3ca836a46/Eatery/Cells/EateryCollectionViewCell.swift#L111
+
+-----
+
 - https://storybook.js.org/  
 - https://github.com/storybooks/storybook/tree/master/app/react-native  
 - https://github.com/oblador/loki/
