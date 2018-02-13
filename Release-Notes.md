@@ -1,5 +1,13 @@
+## v2.6.0
+commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.5.1...master
+
+```markdown
+# NEW #
+- Added a course searcher! Now you can search courses!
+```
+
 ## v2.5.0
-commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.4.2...master
+commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.4.2...v2.5.1
 
 ```markdown
 iPhone X support! Wifi problem reporting! Favoriting buildings! An alternate icon option! Hiding home screen icons! All that, and more, in version 2-5-0!
