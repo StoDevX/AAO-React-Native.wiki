@@ -3,7 +3,7 @@ commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.5.1...master
 
 ```markdown
 # NEW #
-- Added a course searcher! Now you can search courses!
+- Added a course searcher! Now you can search the class and lab schedule!
 ```
 
 ## v2.5.0
