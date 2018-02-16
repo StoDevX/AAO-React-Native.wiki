@@ -6,7 +6,55 @@ commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.5.1...master
 - Added a course searcher! Now you can search the class and lab schedule!
 ```
 
-## v2.5.0
+## v2.5.2
+commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.5.1...v2.5.2
+
+```markdown
+We just sped things up!
+
+Also includes the goodies from v2.5.1:
+
+iPhone X support! Wifi problem reporting! Favoriting buildings! An alternate icon option! Hiding home screen icons! All that, and more, in version 2-5-0!
+
+👏👏👏 We'd like to congratulate Hannes Carlsen on his first contribution to All About Olaf! 👏👏👏
+
+# WIFI REPORTING #
+This is big. IT reached out to us and asked if we could add a way for people to report WiFi problems that they were having. 
+
+So we did! This is the first time we've used your location in the app – we record your current location when you push the button and what device you're using, then we send it to a server that IT maintains. They're planning to look closely at where people are having issues, and this should give them much more clarity in that work.
+
+# NEW #
+- iPhone X support!
+- A calendar of the upcoming KSTO shows, powered by KSTO themselves!
+- A button to "call in" to KSTO! (You'll need a phone to make the call.)
+- KRLX streaming support! (The Carleton radio station.)
+- The ability to "favorite" buildings! (As requested by a student, and built by Hannes!)
+- A new icon choice! Check out the Settings page to switch icons!
+- Toggle switches to hide any number of icons from the home screen!
+- A button to report a wifi problem!
+- A button to open TES!
+
+# FIXES & CHANGES #
+- Internal updates, ofc
+- Made the Bus view go faster
+- Made the Menu views more resilient, with a "try again" button if they fail
+- Made improvements to the KSTO player, added a button on Android to open the stream
+- Added placeholder images to the News story lists
+- Made the News stories open in a web browser
+- Cleaned up the SIS login block in Settings
+- Optimized the Building Hours images
+- Added a prompt for when you've uninstalled Mail.app and the app can't send email, but you've asked it to
+- Restyled all the text-heavy views in the app, like Privacy and Credits
+- Redesigned the home screen colors for the first time ever
+
+# REMOVALS #
+- Removed the custom stylesheet on the News articles – now we just open the website directly
+- We no longer support iOS 8
+- We no longer support Android v4.1, v4.2, or v4.3
+```
+
+
+## v2.5.0, v2.5.1
 commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.4.2...v2.5.1
 
 ```markdown
