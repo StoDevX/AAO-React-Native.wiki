@@ -10,7 +10,7 @@ commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.5.1...master
 commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.5.1...v2.5.2
 
 ```markdown
-We just sped things up!
+New in v2.5.2: We just sped things up!
 
 Also includes the goodies from v2.5.1:
 
