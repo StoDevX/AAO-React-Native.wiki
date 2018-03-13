@@ -12,6 +12,6 @@
 
 # Videos from Apple
 * [Introducing Core ML](https://developer.apple.com/videos/play/wwdc2017/703/)
-* [Core ML in Dept](https://developer.apple.com/videos/play/wwdc2017/710/)
+* [Core ML in Depth](https://developer.apple.com/videos/play/wwdc2017/710/)
 * [Vision Framework: Building on Core ML](https://developer.apple.com/videos/play/wwdc2017/506/)
 * [Natural Language Processing and your Apps](https://developer.apple.com/videos/play/wwdc2017/208/)
