@@ -1,12 +1,14 @@
 ## v2.6.0
-commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.5.1...master
+commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.5.2...master
 
 ```markdown
 # NEW #
-- Added a course searcher! Now you can search the class and lab schedule!
+- Course searcher! Now you can search the class and lab schedule!
+- Revamped navigation! We tweaked some colors and made things a bit simpler.
 
 # FIXES & CHANGES #
-- Made certain things way faster!
+- Made certain operations way faster!
+- Cleaned up the project and updated some dependencies to enhance security!
 ```
 
 ## v2.5.2
