@@ -5,6 +5,7 @@ commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.5.2...master
 # NEW #
 - Course searcher! Now you can search the class and lab schedule!
 - Revamped navigation! We tweaked some colors and made things a bit simpler.
+- Push notifications! Now we can send you notifications.
 
 # FIXES & CHANGES #
 - Made certain operations way faster!
