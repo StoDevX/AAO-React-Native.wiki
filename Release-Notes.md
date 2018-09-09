@@ -2,15 +2,16 @@
 commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.5.2...master
 
 ```markdown
-# NEW #
-- StoPrint view! Now you can view (and release!!!) your jobs from your phone!
+# WHAT'S NEW #
+- StoPrint view! Now you can view (and release!!!) your print jobs from your phone!
 - Course searcher! Now you can search the class and lab schedule!
+- Push notifications! Now you can get notified when things are happening.
 - Revamped navigation! We tweaked some colors and made things a bit simpler.
-- Push notifications! Now we can send you notifications.
 
 # FIXES & CHANGES #
-- Made certain operations way faster!
-- Cleaned up the project and updated some dependencies to enhance security!
+- Made certain things way (waaaaay) faster!
+- Cleaned up old code and did some security updates!
+- Shrunk the size of the app a bunch!
 ```
 
 ## v2.5.2
