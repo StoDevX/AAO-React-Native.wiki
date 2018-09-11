@@ -10,7 +10,9 @@ commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.5.2...master
 
 # FIXES & CHANGES #
 - Made certain things way (waaaaay) faster!
-- Cleaned up old code and did some security updates!
+- Updated a few design-y things.
+- Cleaned up old code!
+- Improved some security!
 - Shrunk the size of the app a bunch!
 ```
 
