@@ -15,6 +15,12 @@ Welcome back, everyone! New year, new update!
 - Updated a few design-y things
 - Cleaned up old code
 - Improved some security
+
+## v2.6.1 ##
+- Fixed an issue where the bus screens would never update
+
+## v2.6.2 ##
+- Fixed an issue with the new popup filters that froze the app on certain devices
 ```
 
 ## v2.6.1
