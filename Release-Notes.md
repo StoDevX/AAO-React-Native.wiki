@@ -1,3 +1,31 @@
+## v2.6.3
+commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.6.2...v2.6.3
+
+```markdown
+Welcome back, everyone! New year, new update!
+
+# WHAT'S NEW #
+• StoPrint view! Now you can view (and release!!!) your print jobs from your phone!
+• Course searcher! Now you can search the class and lab schedule!
+• Push notifications! Now you can get notified when things are happening.
+• Revamped navigation! We tweaked some colors and made things a bit simpler.
+
+# FIXES & CHANGES #
+• Made certain things way (waaaaay) faster
+• Updated a few design-y things
+• Cleaned up old code
+• Improved some security
+
+## v2.6.3 ##
+• Fixed an issue where the Debug view was available outside of development
+
+## v2.6.2 ##
+• Fixed an issue with the new popup filters that froze the app on certain devices
+
+## v2.6.1 ##
+• Fixed an issue where the bus screens would never update
+```
+
 ## v2.6.2
 commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.6.1...v2.6.2
 
