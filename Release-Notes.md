@@ -1,9 +1,9 @@
 ## v2.6.2
 commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.6.1...v2.6.2
 
+```markdown
 Welcome back, everyone! New year, new update!
 
-```markdown
 # WHAT'S NEW #
 - StoPrint view! Now you can view (and release!!!) your print jobs from your phone!
 - Course searcher! Now you can search the class and lab schedule!
