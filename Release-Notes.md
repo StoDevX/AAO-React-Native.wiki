@@ -1,5 +1,4 @@
 ## v2.7.0
-commits: ## v2.6.3
 commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.6.2...v2.6.3
 
 ```markdown
