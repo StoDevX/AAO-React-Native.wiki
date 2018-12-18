@@ -1,3 +1,19 @@
+## v2.7.0
+commits: ## v2.6.3
+commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.6.2...v2.6.3
+
+```markdown
+Welcome back, everyone! New year, new update!
+
+# WHAT'S NEW #
+• We've made it so that the app stores the most up-to-date data on your phone, so you can use the app with the most recent data even if you're offline!
+• Updated our privacy policy to more closely match what we do!
+
+# FIXES & CHANGES #
+• Made some things way faster and cleaner!
+• Included some security updates.
+```
+
 ## v2.6.3
 commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.6.2...v2.6.3
 
