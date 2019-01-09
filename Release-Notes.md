@@ -1,5 +1,5 @@
-## v2.7.0
-commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.6.2...v2.6.3
+## v2.8.0
+commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.6.2...master
 
 ```markdown
 Welcome back, everyone! New year, new update!
@@ -11,6 +11,20 @@ Welcome back, everyone! New year, new update!
 # FIXES & CHANGES #
 • Made some things way faster and cleaner!
 • Included some security updates.
+```
+
+## v2.7.0
+commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.6.2...v2.7.0-rc.2
+
+```markdown
+Welcome back, everyone! New year, new update!
+
+# WHAT'S NEW #
+• Added a handy link to report icy conditions or other safety issues to the college!
+
+# FIXES & CHANGES #
+• Fixed a crash that would happen if the app opened on a calendar event.
+• Fixed an issue where it was impossible to add spaces at the end of the dictionary terms and definitions.
 ```
 
 ## v2.6.3
