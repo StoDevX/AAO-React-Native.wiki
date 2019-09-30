@@ -5,12 +5,15 @@ commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.6.2...master
 Welcome back, everyone! New year, new update!
 
 # WHAT'S NEW #
-• We've made it so that the app stores the most up-to-date data on your phone, so you can use the app with the most recent data even if you're offline!
-• Updated our privacy policy to more closely match what we do!
+• Updated our privacy policy to reflect what we actually do!
+• Refreshed our app icon to be more *modern*!
+• Updated some of the design components and stuff.
 
-# FIXES & CHANGES #
-• Made some things way faster and cleaner!
-• Included some security updates.
+# OLD STUFF WE FIXED/CHANGED #
+• Fixed some nasty bugz.
+• Changed our crash reporting tool so we can squash other bugz!
+• Made some things, like, way faster! (and cleaner!)
+• Made some security updates.
 ```
 
 ## v2.7.0
