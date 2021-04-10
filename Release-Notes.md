@@ -1,17 +1,21 @@
 ## v2.8.0
-commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.6.2...master
+commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.7.0...master
 
 ```markdown
-Welcome back, everyone! New year, new update!
+Welcome back, everyone!
+If you're reading these release notes, you might be interested to know that we're looking for students (from any background) interested in joining the volunteer team (of currently three now-alumni) who keep this app running.
+Send an email to allaboutolaf@stolaf.edu if you're interested—we'd love to hear from you!
+Now onto our changes from the last year or so:
 
 # WHAT'S NEW #
+• Rewrote the app in TypeScript!
 • Updated our privacy policy to reflect what we actually do!
 • Refreshed our app icon to be more *modern*!
-• Updated some of the design components and stuff.
+• Updated some of the design components and made things look more ✨modern✨!
 
 # OLD STUFF WE FIXED/CHANGED #
-• Fixed some nasty bugz.
-• Changed our crash reporting tool so we can squash other bugz!
+• Fixed some nasty bugs and crashes and stuff.
+• Changed our crash reporting tool so we can hear about and fix bugs faster!
 • Made some things, like, way faster! (and cleaner!)
 • Made some security updates.
 ```
