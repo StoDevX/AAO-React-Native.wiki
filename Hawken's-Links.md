@@ -1,23 +1,12 @@
 - [`facebook/dataloader`](https://github.com/facebook/dataloader) – Something something batches data requests
-
 - [`ReactVT/react-vt`](https://github.com/ReactVT/react-vt) – Graphical tool to define flows through your app to test with Enzyme
-
-- [`JumboInteractiveLimited/redux-cache`](https://github.com/JumboInteractiveLimited/redux-cache) – Caching layer for Redux stores
-
 - http://www.kanzaki.com/docs/ical/rrule.html
-
 - https://github.com/andpor/react-native-sqlite-storage
-
 - https://github.com/oblador/react-native-store-review Review the app in-app
-
-- https://medium.com/@kentcdodds/introducing-downshift-for-react-b1de3fca0817
-
+- https://web.archive.org/web/20170908222803/https://medium.com/@kentcdodds/introducing-downshift-for-react-b1de3fca0817
 - https://github.com/saleel/react-native-super-grid
-
 - https://github.com/phil-r/react-native-grid-component
-
 - https://github.com/callstack/react-native-paper
-
 - https://github.com/aksonov/react-native-tableview
 
 -----
