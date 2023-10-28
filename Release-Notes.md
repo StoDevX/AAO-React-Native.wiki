@@ -3,21 +3,50 @@ commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.7.0...master
 
 ```markdown
 Welcome back, everyone!
-If you're reading these release notes, you might be interested to know that we're looking for students (from any background) interested in joining the volunteer team (of currently three now-alumni) who keep this app running.
-Send an email to allaboutolaf@stolaf.edu if you're interested—we'd love to hear from you!
-Now onto our changes from the last year or so:
+
+If you're reading these release notes, we're looking for contributors (from any background) interested in joining the volunteer team who keep this app running.
+Send an email to allaboutolaf@frogpond.tech if you're interested — we'd love to hear from you!
 
 # WHAT'S NEW #
-• Rewrote the app in TypeScript!
-• Updated our privacy policy to reflect what we actually do!
-• Refreshed our app icon to be more *modern*!
-• Updated some of the design components and made things look more ✨modern✨!
+• Darkmode support
+• Native campus directory
+• A-Z campus links in the More view
+• Top-level course catalog search
+• Filtering support in news and streaming
+• Related links in building hours
+• Oleville web view
+• Security policy
+• Updated design components and made things look more modern
 
-# OLD STUFF WE FIXED/CHANGED #
-• Fixed some nasty bugs and crashes and stuff.
-• Changed our crash reporting tool so we can hear about and fix bugs faster!
-• Made some things, like, way faster! (and cleaner!)
-• Made some security updates.
+# FIXES & CHANGES #
+• Relicense the project to AGPL3
+• Updated our privacy policy
+• Changed our crash reporting tool to Sentry
+• Radio streams open the player in a web view
+• Transportation links directly open a web view
+• Fixed some nasty bugs and crashes
+• Made things way faster
+• Security updates
+
+# DEVELOPMENT TOOLING #
+• Rewrote the app in TypeScript
+• Build pipeline caching overhaul
+• Upgrade React Native, Xcode, CocoaPods
+• Feature flags
+• Network logger
+• API tester
+• Component viewer
+• Local server url support
+
+# REMOVALS #
+• Analytics
+• Push notifications
+• Home screen reordering
+• Moodle tile
+• Report a problem tile
+• Safety concerns tile
+• TES SIS tab
+• PoliticOle news tab
 ```
 
 ## v2.7.0
