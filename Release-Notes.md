@@ -1,5 +1,5 @@
 ## v2.8.0
-commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.7.0...master
+commits: https://github.com/StoDevX/AAO-React-Native/compare/v2.8.0...master
 
 ```markdown
 Welcome back, everyone!
