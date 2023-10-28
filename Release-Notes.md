@@ -8,7 +8,7 @@ If you're reading these release notes, we're looking for contributors (from any 
 Send an email to allaboutolaf@frogpond.tech if you're interested — we'd love to hear from you!
 
 # WHAT'S NEW #
-• Darkmode support
+• Dark mode!
 • Native campus directory
 • A-Z campus links in the More view
 • Top-level course catalog search
